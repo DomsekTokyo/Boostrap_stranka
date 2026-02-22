@@ -1,0 +1,12 @@
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.navic {
+  width: 200px;
+  height: 200px;
+}
+
+/*# sourceMappingURL=styly.css.map */
